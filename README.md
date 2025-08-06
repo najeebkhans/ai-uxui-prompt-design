@@ -1,107 +1,109 @@
-# 🎯 Master List: Tools, Plugins & Communities for AI UX/UI Prompt Design
+# 🚀 Ultimate Resource List for Prompt-to-Figma Design Workflows (UX/UI Focused)
 
-This guide includes everything you need to start uploading high-quality prompts related to UX/UI, logo design, illustrations, and social media visuals. Includes tools, plugins, prompt marketplaces, and communities where designers share tips and prompt strategies.
-
----
-
-## 🧠 Communities & Forums
-
-### 🔹 Reddit
-- [r/FigmaDesign](https://www.reddit.com/r/FigmaDesign/)  
-  👉 Share plugins, AI prompt workflows, and Figma-specific design ideas.
-
-- [r/UX_Design](https://www.reddit.com/r/UXDesign)  
-  👉 UX workflows, case studies, and prompt-based AI discussions.
-
-- [r/Midjourney](https://www.reddit.com/r/Midjourney)  
-  👉 Prompt structures, best practices, visual prompt tricks.
+This is your complete list of AI tools, plugins, articles, and communities that help you generate **Figma UI designs, mockups, and prototypes directly from prompts**. Ideal for uploading high-quality prompts for your marketplace MVP.
 
 ---
 
-### 🔹 Official Design Forums
-- [Figma Community Corner](https://forum.figma.com/community-corner-13)  
-  👉 Ask questions, share Figma AI plugin use cases, collaborate.
+## 🧠 Communities & Forums (Prompt Sharing & UX Tools)
 
-- [AIxDESIGN](https://aixdesign.co)  
-  👉 A global Slack + Raindrop-powered community for AI x Design collabs.  
-  🧠 Bookmarks: [AIxDESIGN Resources](https://raindrop.io/aixdesign/a-ix-design-bookmark-library-18077843)
+### 🔸 Reddit
+- [r/FigmaDesign](https://www.reddit.com/r/FigmaDesign/) – Figma plugins, workflows, AI prompt discussions.  
+- [r/UX_Design](https://www.reddit.com/r/UXDesign) – UX & UI designers share tools and prompt workflows.  
+- [r/Midjourney](https://www.reddit.com/r/Midjourney) – Prompt structure, UI image generation tricks.
 
-- [Design with AI by Xinran Ma](https://designwithai.substack.com)  
-  👉 Substack newsletter featuring tools, prompts, and weekly AI+Design tips.
+### 🔸 Figma Official Channels
+- [Figma Community Forum – Community Corner](https://forum.figma.com/community-corner-13) – Ask for prompt-to-Figma use cases.  
+- [AIxDESIGN](https://aixdesign.co) – Global AI + Design Slack community.  
+  🔗 Resources: [AIxDesign Bookmarks](https://raindrop.io/aixdesign/a-ix-design-bookmark-library-18077843)
 
----
-
-## 🧩 Best AI Tools & Plugins for Figma and UX/UI Prompting
-
-### 🟢 **Figma Plugins (Prompt-Based UI Tools)**
-
-1. [Wireframe Designer](https://www.figma.com/community/plugin/1132036653863674299)  
-   - Generate multiple layout wireframes from a single prompt.
-
-2. [UX Pilot](https://www.figma.com/community/plugin/1251102939012924916)  
-   - Prompt-to-UI Figma plugin with “Enhance Prompt” functionality.
-
-3. [Magic Patterns](https://www.magicpatterns.co/)  
-   - AI design system & landing page generator with Slack community.
-
-4. [Ando AI](https://ando.ai)  
-   - AI assistant to generate full layouts from a text prompt inside Figma.
-
-5. [Artifig AI](https://www.figma.com/community/plugin/1275638976276638134)  
-   - Build custom Figma plugins from prompts — no coding needed.
+### 🔸 Design with AI (Substack by Xinran Ma)
+- Weekly newsletter with tools, prompt writing techniques, and case studies.  
+  🔗 [designwithai.substack.com](https://designwithai.substack.com)
 
 ---
 
-### 🟢 **AI Tools for Image & UI Mockup Generation**
+## 🧩 Top Figma Plugins for AI & Prompt Workflows
 
-6. [Galileo AI](https://www.usegalileo.ai/)  
-   - Convert product ideas into high-fidelity UI mockups using prompts.  
-   - Browse community gallery of designs + reuse.
+### 1. [UX Pilot](https://www.figma.com/community/plugin/1251102939012924916)
+- Generate high-fidelity or low-fidelity designs from prompts.
+- Includes an "Enhance Prompt" button.
 
-7. [Uizard](https://uizard.io/)  
-   - Turn text prompts or screenshots into editable multi-screen prototypes.  
-   - Features: Screenshot scanner, Autodesigner, Figma export.
+### 2. [Wireframe Designer](https://www.figma.com/community/plugin/1132036653863674299)
+- Prompt-based wireframe generator with multiple layout variants.
 
-8. [Visily](https://www.visily.ai/)  
-   - Turn hand-drawn sketches or text into UI wireframes and themes.
+### 3. [Magic Patterns](https://www.magicpatterns.co/)
+- Generate landing pages and components with AI prompts.
+- Slack community for prompt sharing and testing.
 
----
+### 4. [Ando AI](https://ando.ai/)
+- Generate mobile/web UI directly inside Figma using prompt assistant.
 
-## 🛍️ Prompt Marketplaces & Inspiration Galleries
+### 5. [Artifig AI](https://www.figma.com/community/plugin/1275638976276638134)
+- Turn prompt ideas into **Figma plugin prototypes** (no code).
 
-9. [PromptBase](https://promptbase.com)  
-   - Sell or browse prompts for Midjourney, ChatGPT, DALL·E, and more.  
-   - Good UI/logo category examples.
-
-10. [Lexica](https://lexica.art)  
-    - Browse AI-generated images + exact prompt text (Stable Diffusion-based).
-
-11. [PromptHero](https://prompthero.com)  
-    - Prompt gallery sorted by model (Midjourney, SDXL, DALL·E).
+### 6. [FigVision](https://www.weavely.ai/blog/top-12-ai-figma-plugins-to-enhance-all-aspects-of-your-product-design-process)
+- Convert screenshots into editable **Figma Auto-Layout files** using AI.
 
 ---
 
-## 📚 Expert Guides & Tutorials
+## 🧠 Figma's Built-in AI Features
 
-- [Design with AI – 4 AI Tools Compared](https://medium.com/@xinranma/i-tested-4-ai-tools-to-generate-ui-from-the-same-prompt-0d2113736cce)  
-  🧪 Breakdown of Galileo, Uizard, UX Pilot & Wireframe Designer prompts.
+### ✅ [First Draft (Figma AI)](https://help.figma.com/hc/en-us/articles/23955143044247-Use-First-Draft-with-Figma-AI)
+- Write prompts like “Dashboard for a crypto app” and it generates **wireframes or layouts** inside your Figma file.
+- Includes smart adjustments for color, layout, spacing, and more.
 
-- [Prototypr – Build a Figma Plugin with Prompts](https://blog.prototypr.io/how-i-built-a-figma-plugin-without-coding-knowledge-0fa1894c4559)  
-  🎓 Case study using Artifig AI.
-
-- [Uizard Blog – UI Design from Prompts](https://uizard.io/blog/create-ui-designs-using-text-prompts/)  
-  🔧 Step-by-step example for generating UI via text input.
-
----
-
-## ✅ Suggested Next Steps
-
-1. **Join & follow**: Reddit (r/FigmaDesign, r/UX_Design), Figma forums, AIxDESIGN, Design with AI.
-2. **Install & test**: UX Pilot, Wireframe Designer, Ando, Artifig AI in Figma.
-3. **Practice prompts**: Use Galileo or Uizard to turn ideas into mockups.
-4. **Explore galleries**: Use PromptBase, Lexica, PromptHero for examples & inspiration.
-5. **Start uploading**: Build your MVP with your own tested and high-quality prompts.
+### ✅ [Figma Make (New Feature)](https://help.figma.com/hc/en-us/articles/31304412302231-Explore-Figma-Make)
+- Upload your Figma frames or use prompts to convert designs into **interactive prototypes or web apps**.
+- Chat-based refinement and one-click preview mode.
+- Official announcement: [The Verge - Figma Make](https://www.theverge.com/2024/9/24/24253252/figma-ai-make-designs-first-draft-app-ui-generator)
 
 ---
 
-Let me know if you want this exported as `.md`, `.pdf`, or `.docx`.
+## 📚 Blogs & Articles (Prompt-to-Figma Tutorials)
+
+### 📘 [Builder.io – Generate Figma Designs with AI](https://www.builder.io/blog/ai-figma)
+- Step-by-step tutorial on how to use prompt-based Figma features.
+- Includes smart duplication, layer renaming, background fills, etc.
+
+### 📘 [Uizard Blog – Text to UI Design](https://uizard.io/blog/create-ui-designs-using-text-prompts/)
+- Explains how to write effective UI prompts using Uizard and export to Figma.
+
+### 📘 [Prototypr.io – Create a Plugin from a Prompt](https://blog.prototypr.io/how-i-built-a-figma-plugin-without-coding-knowledge-0fa1894c4559)
+- Use Artifig AI to create Figma plugins from prompts — no coding needed.
+
+---
+
+## 🛍️ Prompt Marketplaces & Inspiration Libraries
+
+### 🖼️ [PromptBase](https://promptbase.com)
+- Marketplace to buy/sell prompts for UI, logo, illustration, etc.
+
+### 🖼️ [Lexica.art](https://lexica.art)
+- Search prompts with Stable Diffusion-generated images.
+- Reverse-engineer good prompt structure.
+
+### 🖼️ [PromptHero](https://prompthero.com)
+- Midjourney / SDXL / DALL·E prompt templates for UI, icons, branding.
+
+---
+
+## ✅ Action Plan for Your Prompt Marketplace
+
+1. **Join Communities**  
+   Reddit, Figma Forums, Slack groups like AIxDesign.
+
+2. **Test Built-in Tools**  
+   Try First Draft and Figma Make to write and generate editable layouts from prompts.
+
+3. **Install Plugins**  
+   Start with UX Pilot, Wireframe Designer, Magic Patterns, FigVision.
+
+4. **Gather Inspiration**  
+   Explore PromptBase, Lexica, and PromptHero for UI/UX prompt ideas.
+
+5. **Start Uploading**  
+   Create clean prompts with sample outputs (Figma link + prompt) to grow your MVP library.
+
+---
+
+Let me know if you want a downloadable `.md` file or Notion export version!
